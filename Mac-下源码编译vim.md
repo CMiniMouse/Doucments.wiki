@@ -29,7 +29,7 @@ make distclean
             --with-python3-config-dir=/usr/lib/python3.5/config \
             --enable-perlinterp=yes \
             --enable-luainterp=yes \
-            --enable-gui=gtk2 --enable-cscope --prefix=/usr/bin  
+            --enable-gui=gtk2 --enable-cscope --prefix=/usr
 make VIMRUNTIMEDIR=/usr/share/vim/vim80   
 make install   
 
